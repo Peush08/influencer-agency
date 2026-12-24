@@ -32,7 +32,10 @@ This agency uses AI to find Indian beauty, skincare and personal care brands and
 - [Outreach Tracker](https://docs.google.com/spreadsheets/d/1ke846IDdqh04ivhEWNqi5LTlunoDfOm0P9m36Ad4WEA/edit)
 - [Deal Pipeline](https://docs.google.com/spreadsheets/d/1VrCYqy8_QVx5CFz4mMHUXzUJt8A_jYKAxRrjB9ly_FA/edit)
 - [Deal Tracker & Revenue Dashboard](https://docs.google.com/spreadsheets/d/1UovyAK_UsUIRP8bFRiesWJnKYqYGSkUdY3c_0JqJGkc/edit)
+- [Collab Co. Form Responses](https://docs.google.com/spreadsheets/d/1eDPiip_8NEQm1JAxcP1LlDNCqwOv3zIt5SWz1_stNA0/edit)
 
 GitHub issues track milestones.
 
-Daily counts are in [PROGRESS.md](PROGRESS.md). Closed deals are filed in [deals/](deals/README.md).
+Daily counts are in [PROGRESS.md](PROGRESS.md). Day logs are in [logs/](logs/README.md). Inbound creator form fills are in [creators/form-submissions.md](creators/form-submissions.md). Closed deals are filed in [deals/](deals/README.md).
+
+Private creator emails and phone numbers stay in the Google Sheets tracker.
